@@ -1,0 +1,27 @@
+
+# --- 추가: 가상환경·캐시·DB ---
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+media/
+.env
+
+# --- 추가: 가상환경·캐시·DB ---
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+media/
+.env
+
+# --- 추가: 가상환경·캐시·DB ---
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+media/
+.env
