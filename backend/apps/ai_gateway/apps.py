@@ -2,4 +2,4 @@ from django.apps import AppConfig
 
 
 class AiGatewayConfig(AppConfig):
-    name = 'ai_gateway'
+    name = "apps.ai_gateway"
